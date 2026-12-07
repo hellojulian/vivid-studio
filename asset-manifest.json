@@ -237,11 +237,6 @@
       "bytes": 6652
     },
     {
-      "source": "https://framerusercontent.com/assets/TLFJn5MUBGGvBUhB0MtBafodB1g.jpg",
-      "local": "assets/framerusercontent.com/assets/TLFJn5MUBGGvBUhB0MtBafodB1g.jpg",
-      "bytes": 1637612
-    },
-    {
       "source": "https://framerusercontent.com/assets/U9LaDDmbRhzX3sB8g8glTy5feTE.woff2",
       "local": "assets/framerusercontent.com/assets/U9LaDDmbRhzX3sB8g8glTy5feTE.woff2",
       "bytes": 4424
@@ -275,6 +270,11 @@
       "source": "https://framerusercontent.com/assets/Zwfz6xbVe5pmcWRJRgBDHnMkOkI.woff2",
       "local": "assets/framerusercontent.com/assets/Zwfz6xbVe5pmcWRJRgBDHnMkOkI.woff2",
       "bytes": 6948
+    },
+    {
+      "source": "https://framerusercontent.com/assets/aPJkQiZwLlXcoZ4JM8kKDvBjzk.png",
+      "local": "assets/framerusercontent.com/assets/aPJkQiZwLlXcoZ4JM8kKDvBjzk.png",
+      "bytes": 1645847
     },
     {
       "source": "https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2",
@@ -537,6 +537,11 @@
       "bytes": 1682126
     },
     {
+      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/CPPNWNC54FM-uVgN8kOOAnmUvS53tS8dzvqksBlmB-w.CQxnzC0j.mjs",
+      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/CPPNWNC54FM-uVgN8kOOAnmUvS53tS8dzvqksBlmB-w.CQxnzC0j.mjs",
+      "bytes": 146456
+    },
+    {
       "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/DDN4tRh_7.CVPfiMSY.mjs",
       "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/DDN4tRh_7.CVPfiMSY.mjs",
       "bytes": 828
@@ -557,9 +562,9 @@
       "bytes": 9306
     },
     {
-      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/augiA20Il.BpYOEhkX.mjs",
-      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/augiA20Il.BpYOEhkX.mjs",
-      "bytes": 1134
+      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/augiA20Il.Z-85igvT.mjs",
+      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/augiA20Il.Z-85igvT.mjs",
+      "bytes": 1133
     },
     {
       "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/chunk.Dn7cEAG-.Bz3gz4nH.mjs",
@@ -587,19 +592,19 @@
       "bytes": 244
     },
     {
-      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/script_main.CKERd8n4.mjs",
-      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/script_main.CKERd8n4.mjs",
-      "bytes": 7435
+      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/script_main.BWZLy7R5.mjs",
+      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/script_main.BWZLy7R5.mjs",
+      "bytes": 7316
+    },
+    {
+      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/searchIndex-17hdrS2CzWWg.json",
+      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/searchIndex-17hdrS2CzWWg.json",
+      "bytes": 2221
     },
     {
       "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/searchIndex-97NPMxnX8KlK.json",
       "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/searchIndex-97NPMxnX8KlK.json",
-      "bytes": 10934
-    },
-    {
-      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/searchIndex-wqCRDbqFszKL.json",
-      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/searchIndex-wqCRDbqFszKL.json",
-      "bytes": 10934
+      "bytes": 2221
     },
     {
       "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/shared-lib.jCOwTFWO.mjs",
@@ -610,11 +615,6 @@
       "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/toplevel-deps.spD5cfyN.mjs",
       "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/toplevel-deps.spD5cfyN.mjs",
       "bytes": 90860
-    },
-    {
-      "source": "https://framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/x-CzTM_0LUA33U2aKamzWXqCHCzL3XH85svlLoWrqHc.VWPPDJpl.mjs",
-      "local": "assets/framerusercontent.com/sites/7kvVbs5jyckARuYgqaEqsj/x-CzTM_0LUA33U2aKamzWXqCHCzL3XH85svlLoWrqHc.VWPPDJpl.mjs",
-      "bytes": 146456
     },
     {
       "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/P2LQKHE6KA6ZP4AAGN72KDWMHH6ZH3TA/ZC32TK2P7FPS5GFTL46EU6KQJA24ZYDB/7AHDUZ4A7LFLVFUIFSARGIWCRQJHISQP.woff2",
