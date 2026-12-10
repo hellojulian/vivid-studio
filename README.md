@@ -26,6 +26,10 @@ Vivid Studio brings generative AI, media management and timeline editing togethe
 - **Clip continuation** — extend creative sequences.
 - **Media library** — manage generated images and videos in one place.
 
+## Design and development
+
+An independent Studio Hola product by Jules Conway. I shaped the end-to-end creative workflow, designed the application interface and brought image and video generation, media management and timeline editing into one working desktop experience. The central design challenge is maintaining creative continuity as users move between generation and editing, while letting them retain control of their media and timelines.
+
 ## Download Vivid Studio
 
 | | Current preview |
