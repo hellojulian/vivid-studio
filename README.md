@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hellojulian/vivid-studio/main/assets/framerusercontent.com/images/3OCbXFdJTYTCTHEqW16V7txwkFE-dd874d7200b7.png" alt="Vivid Studio creative environment" width="100%">
+<img src="readme-images/hero-rounded.svg" alt="Vivid Studio creative environment" width="100%">
 
 # Vivid Studio
 
