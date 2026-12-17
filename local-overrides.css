@@ -5,3 +5,22 @@
   visibility: hidden !important;
   pointer-events: none !important;
 }
+
+/* Give the final CTA headline enough room for both intended desktop lines. */
+@media (min-width: 810px) and (max-width: 1439.98px) {
+  #final-cta .framer-fvivdo {
+    max-width: 400px;
+  }
+
+  #final-cta .framer-13pcie2 {
+    max-width: 340px;
+    align-self: flex-start;
+  }
+}
+
+/* Balance the naturally wrapping headline on tablets and phones. */
+@media (max-width: 809.98px) {
+  #final-cta h2 {
+    text-wrap: balance;
+  }
+}
